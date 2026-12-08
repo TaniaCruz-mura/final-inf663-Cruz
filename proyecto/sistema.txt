@@ -1,1 +1,4 @@
-
+Tania Cruz 
+registrar usuario
+consultar reportes
+gestinar permisos 
